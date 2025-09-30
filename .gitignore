@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build output
+dist/
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Exclude: Documentation & Testing Files
+# Only essential code will be pushed
+# ==========================================
+
+# All test files
+tests/
+
+# Documentation files
+CODE_REVIEW.md
+CODE_WALKTHROUGH.md
+MANUAL_TESTING_GUIDE.md
+TESTING_GUIDE.md
+PROJECT_SUMMARY.md
+USAGE_GUIDE.md
+FIXES_IMPLEMENTED.md
+COMPLETE_GUIDE.md
+ARCHITECTURE_REVIEW.md
+
+# Manual testing scripts
+manual-test.ts
+my-test.ts
+test-custom-ids.ts
+
+# Keep only: README.md, package.json, tsconfig.json, jest.config.js, src/
