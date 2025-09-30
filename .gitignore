@@ -33,6 +33,7 @@ npm-debug.log*
 tests/
 
 # Documentation files
+README.md
 CODE_REVIEW.md
 CODE_WALKTHROUGH.md
 MANUAL_TESTING_GUIDE.md
